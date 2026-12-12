@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#741a20">
+  <meta name="description" content="Alma Criolla: cucina peruviana a Roma. Contatti, WhatsApp, orari e indicazioni per raggiungerci in Via Ponzio Cominio 67.">
+  <meta property="og:title" content="Alma Criolla | La cucina peruviana a Roma">
+  <meta property="og:description" content="Colazione, pranzo e cena. Contattaci e vieni a trovarci a Roma.">
+  <meta property="og:type" content="website">
+  <title>Alma Criolla | La cucina peruviana a Roma</title>
+  <style>
+    :root {
+      --wine: #741a20;
+      --wine-dark: #431014;
+      --red: #a52a2e;
+      --ink: #211b19;
+      --muted: #746a64;
+      --cream: #fbf7f1;
+      --paper: #fffefa;
+      --line: #eadfd5;
+      --gold: #c69c5d;
+      --green: #247b52;
+      --shadow: 0 18px 50px rgba(54, 24, 18, .09);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 8% 12%, rgba(198,156,93,.11), transparent 22rem),
+        radial-gradient(circle at 95% 38%, rgba(116,26,32,.06), transparent 24rem),
+        var(--cream);
+      font-family: Georgia, 'Times New Roman', serif;
+    }
+    a { color: inherit; }
+    .page-shell { width: min(100% - 36px, 1060px); margin-inline: auto; }
+    header { padding: 24px 0 10px; }
+    .topbar { display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand-mini { display:flex; align-items:center; gap:11px; font-family: Arial, sans-serif; }
+    .brand-mini img { width:44px; height:44px; object-fit:contain; mix-blend-mode:multiply; }
+    .brand-mini strong { display:block; font-size:13px; letter-spacing:.16em; text-transform:uppercase; }
+    .brand-mini span { display:block; margin-top:3px; color:var(--muted); font-size:10px; letter-spacing:.13em; text-transform:uppercase; }
+    .top-link { font:600 12px Arial, sans-serif; text-decoration:none; color:var(--wine); border-bottom:1px solid rgba(116,26,32,.35); padding:7px 0; }
+    .hero { position:relative; overflow:hidden; margin:18px 0 26px; padding:clamp(28px, 6vw, 58px) 22px 42px; text-align:center; background:linear-gradient(145deg, #fffefa, #f5eae0); border:1px solid rgba(198,156,93,.26); border-radius:28px; box-shadow:var(--shadow); }
+    .hero::before, .hero::after { content:""; position:absolute; width:230px; height:230px; border:1px solid rgba(116,26,32,.09); border-radius:50%; pointer-events:none; }
+    .hero::before { top:-145px; left:-105px; box-shadow:0 0 0 22px rgba(116,26,32,.025), 0 0 0 44px rgba(116,26,32,.018); }
+    .hero::after { right:-125px; bottom:-165px; box-shadow:0 0 0 22px rgba(198,156,93,.05), 0 0 0 44px rgba(198,156,93,.03); }
+    .logo-wrap { position:relative; z-index:1; width:min(225px, 62vw); margin:0 auto 14px; padding:8px; background:#fff; border-radius:22px; box-shadow:0 8px 24px rgba(44,22,16,.08); }
+    .logo-wrap img { display:block; width:100%; height:auto; border-radius:16px; }
+    .eyebrow { position:relative; z-index:1; margin:20px 0 10px; color:var(--wine); font:700 10px Arial,sans-serif; letter-spacing:.24em; text-transform:uppercase; }
+    h1 { position:relative; z-index:1; max-width:680px; margin:0 auto; font-size:clamp(31px, 5vw, 49px); line-height:1.04; font-weight:500; letter-spacing:-.035em; }
+    .hero-copy { position:relative; z-index:1; max-width:510px; margin:16px auto 0; color:var(--muted); font:14px/1.75 Arial,sans-serif; }
+    .hero-actions { position:relative; z-index:1; display:flex; justify-content:center; flex-wrap:wrap; gap:10px; margin-top:24px; }
+    .button { display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:46px; padding:12px 18px; border-radius:999px; text-decoration:none; font:700 12px Arial,sans-serif; transition:transform .2s ease, box-shadow .2s ease, background .2s ease; }
+    .button:hover { transform:translateY(-2px); box-shadow:0 8px 20px rgba(54,24,18,.12); }
+    .button-primary { background:var(--wine); color:white; }
+    .button-secondary { background:#fff; color:var(--wine); border:1px solid var(--line); }
+    .button svg { width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round; }
+    .section-heading { margin:42px 0 18px; text-align:center; }
+    .section-heading .eyebrow { margin:0 0 8px; }
+    h2 { margin:0; font-size:clamp(25px, 4vw, 33px); font-weight:500; }
+    .section-sub { margin:9px auto 0; max-width:490px; color:var(--muted); font:13px/1.65 Arial,sans-serif; }
+    .info-grid { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:13px; }
+    .info-card { padding:20px; border:1px solid var(--line); border-radius:18px; background:rgba(255,254,250,.9); box-shadow:0 5px 17px rgba(54,24,18,.035); }
+    .info-label { margin:0 0 9px; color:var(--wine); font:700 9px Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; }
+    .info-card strong { display:block; font-size:17px; line-height:1.4; font-weight:600; }
+    .info-card p { margin:7px 0 0; color:var(--muted); font:12px/1.6 Arial,sans-serif; }
+    .info-card a { display:inline-block; margin-top:12px; color:var(--wine); font:700 11px Arial,sans-serif; text-decoration:none; border-bottom:1px solid rgba(116,26,32,.3); padding-bottom:3px; }
+    .links-grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:13px; }
+    .link-card { min-height:102px; display:flex; align-items:center; gap:15px; padding:18px; border:1px solid var(--line); border-radius:18px; background:rgba(255,254,250,.94); text-decoration:none; box-shadow:0 5px 17px rgba(54,24,18,.035); transition:transform .22s ease, box-shadow .22s ease, border-color .22s ease; }
+    a.link-card:hover { transform:translateY(-3px); border-color:rgba(116,26,32,.28); box-shadow:0 13px 28px rgba(54,24,18,.09); }
+    .link-card:focus-visible, .top-link:focus-visible, .button:focus-visible, .info-card a:focus-visible { outline:3px solid rgba(198,156,93,.75); outline-offset:4px; }
+    .link-card.disabled { cursor:default; opacity:.7; }
+    .icon-box { flex:0 0 47px; width:47px; height:47px; display:grid; place-items:center; border-radius:15px; background:#f6ebe4; color:var(--wine); }
+    .icon-box.green { background:#e8f3ec; color:var(--green); }
+    .icon-box svg { width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+    .link-copy { min-width:0; flex:1; }
+    .link-copy strong { display:block; font-size:17px; font-weight:600; }
+    .link-copy small { display:block; margin-top:5px; color:var(--muted); font:12px/1.45 Arial,sans-serif; overflow-wrap:anywhere; }
+    .link-arrow { color:var(--gold); font:22px Arial,sans-serif; }
+    .status { display:inline-block; margin-top:7px; color:var(--wine); font:700 9px Arial,sans-serif; letter-spacing:.1em; text-transform:uppercase; }
+    .note { margin:18px 0 0; text-align:center; color:#8a7c72; font:11px/1.6 Arial,sans-serif; }
+    .reservation { margin:32px 0 0; padding:25px; border-radius:21px; background:var(--wine-dark); color:#fffaf4; box-shadow:var(--shadow); text-align:center; }
+    .reservation .eyebrow { margin:0 0 9px; color:#e5cda9; }
+    .reservation h2 { color:#fffaf4; font-size:25px; }
+    .reservation p { max-width:540px; margin:10px auto 17px; color:#e9dcd2; font:13px/1.7 Arial,sans-serif; }
+    .reservation .button { background:#fffaf4; color:var(--wine-dark); }
+    .footer { margin:40px 0 24px; text-align:center; }
+    .footer-mark { width:37px; height:37px; object-fit:contain; mix-blend-mode:multiply; opacity:.82; }
+    .footer p { margin:8px 0 0; color:#897d74; font:10px Arial,sans-serif; letter-spacing:.13em; text-transform:uppercase; }
+    .footer .footer-name { color:var(--wine); font:600 13px Georgia,serif; letter-spacing:.16em; }
+    @media (max-width:700px) {
+      .page-shell { width:min(100% - 24px, 520px); }
+      header { padding-top:16px; }
+      .top-link { font-size:11px; }
+      .hero { margin-top:13px; border-radius:22px; padding-inline:16px; }
+      .info-grid { grid-template-columns:1fr; gap:10px; }
+      .info-card { padding:17px; }
+      .links-grid { grid-template-columns:1fr; gap:10px; }
+      .link-card { min-height:88px; padding:15px; }
+      .hero-actions { flex-direction:column; align-items:stretch; max-width:320px; margin-inline:auto; }
+      .reservation { padding:22px 17px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior:auto !important; transition:none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="page-shell">
+    <div class="topbar">
+      <div class="brand-mini">
+        <img src="assets/logo-alma-criolla.webp" alt="">
+        <div><strong>Alma Criolla</strong><span>Ristorante · Peruviano</span></div>
+      </div>
+      <a class="top-link" href="#contatti">Contattaci</a>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero" aria-labelledby="main-title">
+      <div class="logo-wrap">
+        <img src="assets/logo-alma-criolla.webp" alt="Logo di Alma Criolla, ristorante peruviano">
+      </div>
+      <p class="eyebrow">La cucina peruviana a Roma 🇵🇪</p>
+      <h1 id="main-title">I sapori del Perù, <span style="color:var(--wine)">a Roma.</span></h1>
+      <p class="hero-copy">Colazione, pranzo e cena. Qui trovi i nostri contatti e tutte le informazioni per scriverci, chiamarci o venirci a trovare.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="https://wa.me/393884922931?text=Ciao%21%20Vorrei%20avere%20informazioni%20e%20prenotare%20un%20tavolo." target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"/><path d="M9 8.5c.5 2.5 2 4 4.5 5l1.2-1.1 2 .8"/></svg>
+          Scrivici su WhatsApp
+        </a>
+        <a class="button button-secondary" href="https://www.google.com/maps/place/Alma+Criolla/@41.862354,12.5583144,19z/data=!3m1!4b1!4m6!3m5!1s0x132f6355385cab1d:0x5c1c50537ee26538!8m2!3d41.862353!4d12.5589581!16s%2Fg%2F11rshb06mq?entry=ttu&amp;g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          Come raggiungerci
+        </a>
+      </div>
+    </section>
+
+    <section aria-labelledby="info-title">
+      <div class="section-heading">
+        <p class="eyebrow">Vieni a trovarci</p>
+        <h2 id="info-title">Le informazioni utili</h2>
+        <p class="section-sub">Tutto quello che ti serve per organizzare la tua visita ad Alma Criolla.</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <p class="info-label">Dove siamo</p>
+          <strong>Via Ponzio Cominio, 67</strong>
+          <p>00175 Roma RM, Italia</p>
+          <a href="https://www.google.com/maps/place/Alma+Criolla/@41.862354,12.5583144,19z/data=!3m1!4b1!4m6!3m5!1s0x132f6355385cab1d:0x5c1c50537ee26538!8m2!3d41.862353!4d12.5589581!16s%2Fg%2F11rshb06mq?entry=ttu&amp;g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Apri in Google Maps ↗</a>
+        </article>
+        <article class="info-card">
+          <p class="info-label">Orari</p>
+          <strong>9:00 – 23:00</strong>
+          <p>Colazione · Pranzo · Cena</p>
+        </article>
+        <article class="info-card">
+          <p class="info-label">Prenotazioni</p>
+          <strong>Prenota il tuo tavolo</strong>
+          <p>Prenota online oppure chiamaci direttamente.</p>
+          <a href="#prenotazioni">Scopri come prenotare ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contatti" aria-labelledby="contact-title">
+      <div class="section-heading">
+        <p class="eyebrow">Resta in contatto</p>
+        <h2 id="contact-title">Siamo a un clic di distanza</h2>
+        <p class="section-sub">Scegli il modo che preferisci per metterti in contatto con noi.</p>
+      </div>
+      <div class="links-grid">
+        <a class="link-card" href="https://wa.me/393884922931?text=Ciao%21%20Vorrei%20avere%20informazioni%20e%20prenotare%20un%20tavolo." target="_blank" rel="noopener noreferrer" aria-label="Scrivi ad Alma Criolla su WhatsApp">
+          <span class="icon-box green" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"/><path d="M9 8.5c.5 2.5 2 4 4.5 5l1.2-1.1 2 .8c.2 1.4-.7 2.3-2.1 2.3-3.7-.1-7.2-3.6-7.3-7.3 0-1.4.9-2.3 2.3-2.1l.8 2Z"/></svg></span>
+          <span class="link-copy"><strong>WhatsApp</strong><small>+39 388 492 2931 · Scrivici direttamente</small></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="link-card" href="tel:+393884922931" aria-label="Chiama Alma Criolla al numero +39 388 492 2931">
+          <span class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.8a15 15 0 0 0 5.7 5.7L16 13l5 2v4c0 1.1-.9 2-2 2C10 21 3 14 3 5c0-1.1.9-2 2-2Z"/></svg></span>
+          <span class="link-copy"><strong>Telefono</strong><small>+39 388 492 2931 · Chiama per prenotare</small></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="link-card" href="https://www.instagram.com/almacriollaroma/" target="_blank" rel="noopener noreferrer" aria-label="Visita Instagram di Alma Criolla">
+          <span class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></span>
+          <span class="link-copy"><strong>Instagram</strong><small>@almacriollaroma</small></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="link-card" href="mailto:almacriolla.it@gmail.com" aria-label="Scrivi un'email ad Alma Criolla">
+          <span class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span>
+          <span class="link-copy"><strong>Email</strong><small>almacriolla.it@gmail.com</small></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="link-card" href="https://www.google.com/maps/place/Alma+Criolla/@41.862354,12.5583144,19z/data=!3m1!4b1!4m6!3m5!1s0x132f6355385cab1d:0x5c1c50537ee26538!8m2!3d41.862353!4d12.5589581!16s%2Fg%2F11rshb06mq?entry=ttu&amp;g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="Apri la posizione di Alma Criolla su Google Maps">
+          <span class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <span class="link-copy"><strong>Posizione</strong><small>Via Ponzio Cominio, 67 · Roma</small></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+
+      </div>
+    </section>
+
+    <section class="reservation" id="prenotazioni" aria-labelledby="reservation-title">
+      <p class="eyebrow">Ti aspettiamo</p>
+      <h2 id="reservation-title">Un tavolo da Alma Criolla?</h2>
+      <p>Scegli il modo che preferisci per riservare il tuo tavolo: online oppure per telefono.</p>
+      <div class="hero-actions">
+        <a class="button" href="https://bookta.it/almacriolla?s=gmb" target="_blank" rel="noopener noreferrer">Prenota con Bookta ↗</a>
+        <a class="button" href="https://www.thefork.it/ristorante/alma-criolla-r724373#booking=" target="_blank" rel="noopener noreferrer">Prenota con TheFork ↗</a>
+        <a class="button" href="tel:+393884922931">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.8a15 15 0 0 0 5.7 5.7L16 13l5 2v4c0 1.1-.9 2-2 2C10 21 3 14 3 5c0-1.1.9-2 2-2Z"/></svg>
+          Chiama per prenotare
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer page-shell">
+    <img class="footer-mark" src="assets/logo-alma-criolla.webp" alt="">
+    <p class="footer-name">Alma Criolla</p>
+    <p>La cucina peruviana a Roma · 🇵🇪</p>
+    <p>Via Ponzio Cominio, 67 · 00175 Roma</p>
+  </footer>
+</body>
+</html>
